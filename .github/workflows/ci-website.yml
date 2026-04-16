@@ -57,7 +57,7 @@ jobs:
       - name: Test
         run: yarn test
       - name: Cypress
-        uses: cypress-io/github-action@v6
+        uses: cypress-io/github-action@v7
         with:
           working-directory: packages/website
           start: yarn test-cypress
@@ -114,7 +114,7 @@ jobs:
       - name: Test
         run: yarn test
       - name: Cypress
-        uses: cypress-io/github-action@v6
+        uses: cypress-io/github-action@v7
         with:
           working-directory: packages/website
           start: yarn test-cypress
@@ -149,7 +149,7 @@ jobs:
       - name: Test
         run: yarn test
       - name: Cypress
-        uses: cypress-io/github-action@v6
+        uses: cypress-io/github-action@v7
         with:
           working-directory: packages/website
           start: yarn test-cypress
